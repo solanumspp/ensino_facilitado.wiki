@@ -1,5 +1,3 @@
-# GAME ENSINO_FACILITADO
-
 ## **Funcionalidades do jogo:**
 
 - O jogador pode escolher entre as modalidades de palavras e matemática.
