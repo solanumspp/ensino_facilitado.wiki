@@ -101,3 +101,6 @@ void jogo_palavras() {
   }
 }
 ```
+
+- O código utiliza a biblioteca random para gerar palavras aleatórias.
+- As funções mostrarPalavra e verificarResposta são exemplos de como mostrar a palavra no display e verificar a resposta do jogador, respectivamente.
